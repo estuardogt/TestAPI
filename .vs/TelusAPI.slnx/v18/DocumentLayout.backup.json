@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ehernandez\\source\\repos\\TelusAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5DA5E46-8B16-4809-9762-42FAF42A4C93}|TelusAPI.csproj|c:\\users\\ehernandez\\source\\repos\\telusapi\\quotes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5DA5E46-8B16-4809-9762-42FAF42A4C93}|TelusAPI.csproj|solutionrelative:quotes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5DA5E46-8B16-4809-9762-42FAF42A4C93}|TelusAPI.csproj|c:\\users\\ehernandez\\source\\repos\\telusapi\\quotemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5DA5E46-8B16-4809-9762-42FAF42A4C93}|TelusAPI.csproj|solutionrelative:quotemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5DA5E46-8B16-4809-9762-42FAF42A4C93}|TelusAPI.csproj|c:\\users\\ehernandez\\source\\repos\\telusapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5DA5E46-8B16-4809-9762-42FAF42A4C93}|TelusAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5DA5E46-8B16-4809-9762-42FAF42A4C93}|TelusAPI.csproj|c:\\users\\ehernandez\\source\\repos\\telusapi\\telusapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B5DA5E46-8B16-4809-9762-42FAF42A4C93}|TelusAPI.csproj|solutionrelative:telusapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5DA5E46-8B16-4809-9762-42FAF42A4C93}|TelusAPI.csproj|c:\\users\\ehernandez\\source\\repos\\telusapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B5DA5E46-8B16-4809-9762-42FAF42A4C93}|TelusAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TelusAPI",
+              "DocumentMoniker": "C:\\Users\\ehernandez\\source\\repos\\TelusAPI\\TelusAPI.csproj",
+              "RelativeDocumentMoniker": "TelusAPI.csproj",
+              "ToolTip": "C:\\Users\\ehernandez\\source\\repos\\TelusAPI\\TelusAPI.csproj",
+              "RelativeToolTip": "TelusAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-08T21:46:24.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuoteModel.cs",
+              "DocumentMoniker": "C:\\Users\\ehernandez\\source\\repos\\TelusAPI\\QuoteModel.cs",
+              "RelativeDocumentMoniker": "QuoteModel.cs",
+              "ToolTip": "C:\\Users\\ehernandez\\source\\repos\\TelusAPI\\QuoteModel.cs",
+              "RelativeToolTip": "QuoteModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T21:52:36.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Quotes.cs",
+              "DocumentMoniker": "C:\\Users\\ehernandez\\source\\repos\\TelusAPI\\Quotes.cs",
+              "RelativeDocumentMoniker": "Quotes.cs",
+              "ToolTip": "C:\\Users\\ehernandez\\source\\repos\\TelusAPI\\Quotes.cs",
+              "RelativeToolTip": "Quotes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T21:50:11.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ehernandez\\source\\repos\\TelusAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ehernandez\\source\\repos\\TelusAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T21:41:32.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ehernandez\\source\\repos\\TelusAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\ehernandez\\source\\repos\\TelusAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-08T21:41:25.576Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
